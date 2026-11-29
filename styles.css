@@ -1,0 +1,29 @@
+/* || Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --white: #fff;
+  --black: #000;
+  --grey-950: #151515;
+  --grey-500: #686868;
+  --grey-400: #adadad;
+  --grey-200: #d8d8d8;
+  --grey-50: #fafafa;
+  --blue-400: #4bb1da;
+  --violet-500: #726cee;
+  --yellow-300: #edd556;
+  --purple-600: #8e4cb6;
+}
+
+/* || Main Styles */
+
+body {
+  font-style: normal;
+  font-family: 'Epilogue', sans-serif;
+  font-optical-sizing: auto;
+}
