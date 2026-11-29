@@ -3,8 +3,6 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
-
     <link
       rel="icon"
       type="image/png"
@@ -23,10 +21,30 @@
   </head>
   <body>
     <header>
-      <img src="./images/logo.svg" alt="Snap logo" />
-      <button class="mobile-menu-button" id="mobileMenuBtn">
-        <img src="./images/icon-menu.svg" alt="Menu button" />
-      </button>
+      <div class="logo-desktop-nav-container">
+        <img src="./images/logo.svg" alt="Snap logo" />
+        <nav class="desktop-nav">
+          <ul>
+            <li>
+              <a class="desktop-nav-link" href="#">Features </a>
+              <img src="./images/icon-arrow-down.svg" alt="Arrow down icon" />
+            </li>
+            <li>
+              <a class="desktop-nav-link" href="#">Company </a>
+              <img src="./images/icon-arrow-down.svg" alt="Arrow down icon" />
+            </li>
+            <li><a class="desktop-nav-link" href="#">Careers</a></li>
+            <li><a class="desktop-nav-link" href="#">About</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="header-buttons-container">
+        <a class="login-link" href="#">Login</a>
+        <button class="register-button">Register</button>
+        <button class="mobile-menu-button" id="mobileMenuBtn">
+          <img src="./images/icon-menu.svg" alt="Menu button" />
+        </button>
+      </div>
     </header>
     <main>
       <section class="main-content">
@@ -34,6 +52,11 @@
           <img
             class="hero-image-mobile"
             src="./images/image-hero-mobile.png"
+            alt="Illustrative image with a man on a laptop in a yellwo circle"
+          />
+          <img
+            class="hero-image-desktop"
+            src="./images/image-hero-desktop.png"
             alt="Illustrative image with a man on a laptop in a yellwo circle"
           />
         </div>
