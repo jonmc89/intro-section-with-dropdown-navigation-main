@@ -27,3 +27,114 @@ body {
   font-family: 'Epilogue', sans-serif;
   font-optical-sizing: auto;
 }
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-block-end: 1.5rem;
+  padding: 1rem 1rem 0 1rem;
+}
+
+.mobile-menu-button {
+  cursor: pointer;
+  border: none;
+
+  background-color: transparent;
+}
+
+.mobile-menu-button:focus-visible {
+  outline: 0.1rem solid var(--violet-500);
+  outline-offset: 0.3rem;
+}
+
+/* Main Content */
+
+.hero-image-container {
+  margin-block-end: 3rem;
+}
+
+.hero-image-mobile {
+  width: 100%;
+  height: auto;
+}
+
+.main-content-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 0 1rem;
+}
+
+.content-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+
+  h1 {
+    color: var(--grey-950);
+    font-size: 2.25rem;
+  }
+
+  p {
+    width: 38ch;
+    color: var(--grey-500);
+    line-height: 155%;
+    text-align: center;
+  }
+}
+
+.learn-more-button {
+  transition:
+    color 0.2s ease-in-out,
+    background-color 0.2s ease-in-out;
+  cursor: pointer;
+  border: 0.1rem solid var(--grey-950);
+  border-radius: 0.9375rem;
+  background-color: var(--grey-950);
+  padding: 0.5rem 1.5rem;
+  width: 8.5rem;
+  height: 3rem;
+  color: var(--white);
+  font-weight: 700;
+}
+
+.learn-more-button:focus-visible {
+  outline: 0.1rem solid var(--violet-500);
+  outline-offset: 0.2rem;
+}
+
+.learn-more-button:hover {
+  background-color: var(--white);
+  color: var(--grey-950);
+}
+
+.brand-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.databiz-logo {
+  width: 5.0781rem;
+  height: 0.8975rem;
+}
+
+.audiophile-logo {
+  width: 3.3044rem;
+  height: 1.625rem;
+}
+
+.meet-logo {
+  width: 4.0088rem;
+  height: 0.8975rem;
+}
+
+.maker-logo {
+  width: 3.6812rem;
+  height: 1.0775rem;
+}
