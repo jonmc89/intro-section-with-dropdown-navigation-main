@@ -34,8 +34,8 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-block-end: 1.5rem;
-  padding: 1rem 1rem 0 1rem;
+  margin-block-end: 24px;
+  padding: 16px 16px 0 16px;
 }
 
 .mobile-menu-button {
@@ -46,14 +46,14 @@ header {
 }
 
 .mobile-menu-button:focus-visible {
-  outline: 0.1rem solid var(--violet-500);
-  outline-offset: 0.3rem;
+  outline: 1.6px solid var(--violet-500);
+  outline-offset: 4.8px;
 }
 
 /* Main Content */
 
 .hero-image-container {
-  margin-block-end: 3rem;
+  margin-block-end: 48px;
 }
 
 .hero-image-mobile {
@@ -64,24 +64,25 @@ header {
 .main-content-text {
   display: flex;
   flex-direction: column;
-  gap: 3rem;
-  padding: 0 1rem;
+  gap: 48px;
+  padding: 0 16px;
 }
 
 .content-text {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1.5rem;
+  gap: 24px;
 
   h1 {
     color: var(--grey-950);
-    font-size: 2.25rem;
+    font-size: clamp(36px, 7vw, 80px);
   }
 
   p {
     width: 38ch;
     color: var(--grey-500);
+    font-size: clamp(16px, 7vw, 18px);
     line-height: 155%;
     text-align: center;
   }
@@ -92,19 +93,19 @@ header {
     color 0.2s ease-in-out,
     background-color 0.2s ease-in-out;
   cursor: pointer;
-  border: 0.1rem solid var(--grey-950);
-  border-radius: 0.9375rem;
+  border: 1.6px solid var(--grey-950);
+  border-radius: 15px;
   background-color: var(--grey-950);
-  padding: 0.5rem 1.5rem;
-  width: 8.5rem;
-  height: 3rem;
+  padding: 8px 24px;
+  width: 136px;
+  height: 48px;
   color: var(--white);
   font-weight: 700;
 }
 
 .learn-more-button:focus-visible {
-  outline: 0.1rem solid var(--violet-500);
-  outline-offset: 0.2rem;
+  outline: 1.6px solid var(--violet-500);
+  outline-offset: 3.2px;
 }
 
 .learn-more-button:hover {
@@ -116,25 +117,57 @@ header {
   display: flex;
   justify-content: space-around;
   align-items: center;
-  gap: 1.5rem;
+  gap: 24px;
 }
 
 .databiz-logo {
-  width: 5.0781rem;
-  height: 0.8975rem;
+  width: 81.2496px;
+  height: 14.36px;
 }
 
 .audiophile-logo {
-  width: 3.3044rem;
-  height: 1.625rem;
+  width: 52.8704px;
+  height: 26px;
 }
 
 .meet-logo {
-  width: 4.0088rem;
-  height: 0.8975rem;
+  width: 64.1408px;
+  height: 14.36px;
 }
 
 .maker-logo {
-  width: 3.6812rem;
-  height: 1.0775rem;
+  width: 58.8992px;
+  height: 17.24px;
+}
+
+/* || Media Queries */
+
+@media screen and (min-width: 768px) {
+  header {
+    padding: 24px 24px 0 24px;
+  }
+
+  .hero-image-container {
+    margin-block-end: 64px;
+  }
+
+  .content-text {
+    p {
+      width: 60ch;
+    }
+  }
+
+  .learn-more-button {
+    width: 10.1875rem;
+    height: 3.5rem;
+  }
+
+  .brand-container img {
+    width: 6rem;
+    height: auto;
+  }
+
+  .main-content-text {
+    gap: 3.5rem;
+  }
 }
