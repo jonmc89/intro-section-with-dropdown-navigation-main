@@ -16,10 +16,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
     <title>Frontend Mentor | Intro section with dropdown navigation</title>
   </head>
   <body>
+    <div id="overlay" class="overlay"></div>
+    <nav id="mobileMenu" class="mobile-nav" hidden inert></nav>
     <header>
       <div class="logo-desktop-nav-container">
         <img src="./images/logo.svg" alt="Snap logo" />
@@ -41,8 +43,14 @@
       <div class="header-buttons-container">
         <a class="login-link" href="#">Login</a>
         <button class="register-button">Register</button>
-        <button class="mobile-menu-button" id="mobileMenuBtn">
-          <img src="./images/icon-menu.svg" alt="Menu button" />
+        <button
+          class="mobile-menu-button"
+          id="mobileMenuBtn"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <img id="menuIcon" src="./images/icon-menu.svg" alt="Menu button" />
         </button>
       </div>
     </header>

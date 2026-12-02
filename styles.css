@@ -28,9 +28,48 @@ body {
 }
 
 body {
+  position: relative;
+  height: 100vh;
   font-style: normal;
   font-family: 'Epilogue', sans-serif;
   font-optical-sizing: auto;
+}
+
+.overlay {
+  position: absolute;
+  opacity: 0;
+  z-index: -1;
+  transition: opacity 0.2s ease-in-out;
+  background-color: var(--grey-500);
+  width: 100%;
+  height: 100%;
+}
+
+.overlay-visible {
+  opacity: 0.5;
+  z-index: 10;
+}
+
+.mobile-nav {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translateX(100vw);
+  opacity: 0;
+  transition:
+    opacity 0.2s ease-in-out,
+    transform 0.2s ease-in-out;
+  background-color: var(--white);
+  width: 15rem;
+  height: 100vh;
+  pointer-events: none;
+}
+
+.show-mobile-nav {
+  transform: translateX(0);
+  opacity: 1;
+  z-index: 99;
+  pointer-events: auto;
 }
 
 /* Header */
@@ -40,7 +79,7 @@ header {
   justify-content: space-between;
   align-items: center;
   margin-block-end: 24px;
-  padding: 16px 16px 0 16px;
+  padding: 1rem;
 }
 
 .logo-desktop-nav-container {
@@ -79,9 +118,11 @@ header {
 }
 
 .mobile-menu-button {
+  z-index: 99;
   cursor: pointer;
   border: none;
   background-color: transparent;
+  height: 1rem;
 }
 
 .mobile-menu-button:focus-visible {
