@@ -5,13 +5,11 @@ const overlayEl = document.getElementById('overlay');
 
 mobileMenuBtnEl.addEventListener('click', () => {
   if (mobileMenuBtnEl.getAttribute('aria-expanded') === 'false') {
-    mobileMenuEl.hidden = false;
     mobileMenuEl.inert = false;
     mobileMenuBtnEl.setAttribute('aria-expanded', 'true');
     overlayEl.classList.add('overlay-visible');
     mobileMenuEl.classList.add('show-mobile-nav');
   } else {
-    mobileMenuEl.hidden = true;
     mobileMenuEl.inert = true;
     mobileMenuBtnEl.setAttribute('aria-expanded', 'false');
     overlayEl.classList.remove('overlay-visible');

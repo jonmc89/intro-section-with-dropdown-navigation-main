@@ -270,6 +270,10 @@ header {
 /* || Media Queries */
 
 @media screen and (min-width: 48rem) {
+  .mobile-nav {
+    width: 16.75rem;
+  }
+
   header {
     padding: 1.5rem 2rem;
   }
