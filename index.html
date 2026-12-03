@@ -23,9 +23,48 @@
     <div id="overlay" class="overlay"></div>
     <nav id="mobileMenu" class="mobile-nav" inert>
       <ul>
-        <li class="mobile-nav-list-item">
-          <a href="#">Features</a
-          ><img src="./images/icon-arrow-down.svg" alt="" />
+        <li
+          id="featuresListItem"
+          class="mobile-nav-list-item"
+          aria-label="Open features dropdown"
+          aria-expanded="false"
+          aria-controls="featuresMenu"
+        >
+          <div>
+            <a href="#">Features</a
+            ><img
+              id="featuresArrowDown"
+              src="./images/icon-arrow-down.svg"
+              alt="Arrow Icon"
+            />
+          </div>
+          <ul id="featuresMenu" class="features-dropdown-menu" inert>
+            <li>
+              <img src="./images/icon-todo.svg" alt="To Do List icon" /><a
+                class="feature-menu-link"
+                href="#"
+                >To Do List</a
+              >
+            </li>
+            <li>
+              <img
+                src="./images/icon-calendar.svg"
+                alt="Calendar List icon"
+              /><a class="feature-menu-link" href="#">Calendar</a>
+            </li>
+            <li>
+              <img
+                src="./images/icon-reminders.svg"
+                alt="Reminder List icon"
+              /><a class="feature-menu-link" href="#">Reminders</a>
+            </li>
+            <li>
+              <img
+                src="./images/icon-planning.svg"
+                alt="Planning List icon"
+              /><a class="feature-menu-link" href="#">Planning</a>
+            </li>
+          </ul>
         </li>
         <li class="mobile-nav-list-item">
           <a href="#">Company</a

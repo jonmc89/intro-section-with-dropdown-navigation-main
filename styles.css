@@ -35,6 +35,8 @@ body {
   font-optical-sizing: auto;
 }
 
+/* Overlay */
+
 .overlay {
   position: absolute;
   opacity: 0;
@@ -49,6 +51,8 @@ body {
   opacity: 0.5;
   z-index: 10;
 }
+
+/* Mobile Menu */
 
 .mobile-nav {
   display: flex;
@@ -79,7 +83,6 @@ body {
 .mobile-nav-list-item {
   display: flex;
   align-items: center;
-  gap: 1rem;
   cursor: pointer;
 }
 
@@ -136,6 +139,62 @@ body {
   opacity: 1;
   z-index: 99;
   pointer-events: auto;
+}
+
+.mobile-nav-list-item img {
+  transition: transform 0.1s ease-in-out;
+}
+
+.arrow-rotate {
+  transform: rotate(180deg);
+}
+
+/* Features Dropdown menu */
+
+.features-dropdown-menu {
+  transition:
+    opacity 0.2s ease-in-out,
+    max-height 0.2s ease-in-out,
+    padding-top 0.2s ease-in-out;
+  padding-left: 1.5rem;
+  max-height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.show-features-drop-down {
+  opacity: 1;
+  padding-top: 1rem;
+  max-height: 12rem;
+  pointer-events: auto;
+}
+
+.features-dropdown-menu li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.feature-menu-link {
+  transition: color 0.2s ease-in-out;
+  color: var(--grey-500);
+  text-decoration: none;
+}
+
+.feature-menu-link:hover {
+  color: var(--grey-950);
+}
+
+#featuresListItem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+#featuresListItem div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
 }
 
 /* Header */
