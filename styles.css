@@ -118,16 +118,17 @@ body {
 .mobile-menu-register-button {
   transition:
     color 0.2s ease-in-out,
-    background-colors 0.2s ease-in-out;
-  border: 0.1rem solid var(--grey-950);
+    border-color 0.2s ease-in-out;
+  border: 0.1rem solid var(--grey-500);
   border-radius: 0.875rem;
   background-color: transparent;
   height: 3rem;
+  color: var(--grey-500);
 }
 
 .mobile-menu-register-button:hover {
-  background-color: var(--grey-950);
-  color: var(--white);
+  border-color: var(--grey-950);
+  color: var(--grey-950);
 }
 
 .show-mobile-nav {
@@ -218,9 +219,11 @@ header {
 
 .register-button {
   display: none;
-  transition: color 0.2s ease-in-out;
+  transition:
+    color 0.2s ease-in-out,
+    border-color 0.2s ease-in-out;
   cursor: pointer;
-  border: 0.1rem solid var(--grey-950);
+  border: 0.1rem solid var(--grey-500);
   border-radius: 0.875rem;
   background-color: transparent;
   width: 6.5rem;
@@ -233,6 +236,7 @@ header {
 }
 
 .register-button:hover {
+  border-color: var(--grey-950);
   color: var(--grey-950);
 }
 
