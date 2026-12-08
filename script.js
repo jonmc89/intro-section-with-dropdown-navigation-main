@@ -7,6 +7,9 @@ const overlayEl = document.getElementById('overlay');
 const featuresListItemEL = document.getElementById('featuresListItem');
 const featuresArrowDownEL = document.getElementById('featuresArrowDown');
 const featuresDropDownEl = document.getElementById('featuresMenu');
+const companyDropDownEl = document.getElementById('companyMenu');
+const companyArrowDownEl = document.getElementById('companyArrowDown');
+const companyListItemEl = document.getElementById('companyListItem');
 
 // Mobile Menu
 
@@ -41,5 +44,21 @@ featuresListItemEL.addEventListener('click', () => {
     featuresListItemEL.setAttribute('aria-expanded', 'false');
     featuresDropDownEl.classList.remove('show-features-drop-down');
     featuresArrowDownEL.classList.remove('arrow-rotate');
+  }
+});
+
+// Company Drop Down Menu
+
+companyListItemEl.addEventListener('click', () => {
+  if (companyListItemEl.getAttribute('aria-expanded') === 'false') {
+    companyDropDownEl.inert = false;
+    companyListItemEl.setAttribute('aria-expanded', 'true');
+    companyDropDownEl.classList.add('show-features-drop-down');
+    companyArrowDownEl.classList.add('arrow-rotate');
+  } else {
+    companyDropDownEl.inert = true;
+    companyListItemEl.setAttribute('aria-expanded', 'false');
+    companyDropDownEl.classList.remove('show-features-drop-down');
+    companyArrowDownEl.classList.remove('arrow-rotate');
   }
 });

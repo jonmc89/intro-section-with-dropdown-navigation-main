@@ -66,9 +66,32 @@
             </li>
           </ul>
         </li>
-        <li class="mobile-nav-list-item">
-          <a href="#">Company</a
-          ><img src="./images/icon-arrow-down.svg" alt="" />
+        <li
+          id="companyListItem"
+          class="mobile-nav-list-item"
+          aria-label="Open company dropdown"
+          aria-expanded="false"
+          aria-controls="companyMenu"
+        >
+          <div>
+            <a href="#">Company</a
+            ><img
+              id="companyArrowDown"
+              src="./images/icon-arrow-down.svg"
+              alt=""
+            />
+          </div>
+          <ul id="companyMenu" class="company-dropdown-menu" inert>
+            <li>
+              <a class="company-menu-link" href="#">History</a>
+            </li>
+            <li>
+              <a class="company-menu-link" href="#">Our Team</a>
+            </li>
+            <li>
+              <a class="company-menu-link" href="#">Blog</a>
+            </li>
+          </ul>
         </li>
         <li class="mobile-nav-list-item">
           <a href="#">Careers</a>

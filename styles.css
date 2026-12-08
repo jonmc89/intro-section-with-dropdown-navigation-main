@@ -149,9 +149,10 @@ body {
   transform: rotate(180deg);
 }
 
-/* Features Dropdown menu */
+/* Dropdown menus */
 
-.features-dropdown-menu {
+.features-dropdown-menu,
+.company-dropdown-menu {
   transition:
     opacity 0.2s ease-in-out,
     max-height 0.2s ease-in-out,
@@ -169,29 +170,41 @@ body {
   pointer-events: auto;
 }
 
-.features-dropdown-menu li {
+.show-company-drop-down {
+  opacity: 1;
+  padding-top: 1rem;
+  max-height: 12rem;
+  pointer-events: auto;
+}
+
+.features-dropdown-menu li,
+.company-dropdown-menu li {
   display: flex;
   align-items: center;
   gap: 1rem;
 }
 
-.feature-menu-link {
+.feature-menu-link,
+.company-menu-link {
   transition: color 0.2s ease-in-out;
   color: var(--grey-500);
   text-decoration: none;
 }
 
-.feature-menu-link:hover {
+.feature-menu-link:hover,
+.company-menu-link:hover {
   color: var(--grey-950);
 }
 
-#featuresListItem {
+#featuresListItem,
+#companyListItem {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
 
-#featuresListItem div {
+#featuresListItem div,
+#companyListItem div {
   display: flex;
   align-items: center;
   gap: 1rem;
