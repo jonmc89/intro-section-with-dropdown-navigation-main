@@ -227,7 +227,6 @@ header {
 
 .desktop-nav {
   display: none;
-
   ul {
     display: flex;
     gap: 2.5rem;
@@ -252,6 +251,61 @@ header {
 }
 
 .desktop-nav-link:hover {
+  color: var(--grey-950);
+}
+
+/* Desktop Features Dropdown */
+
+.desktop-features,
+.desktop-company {
+  position: relative;
+}
+
+.desktop-features-dropdown,
+.desktop-company-dropdown {
+  position: absolute;
+  top: 2rem;
+  z-index: 99;
+  box-shadow: 0rem 0.5rem 0.5rem var(--grey-500);
+  border-radius: 0.625rem;
+  background-color: var(--white);
+  padding: 1rem;
+  width: auto;
+  height: auto;
+}
+
+.desktop-features-dropdown {
+  left: -4rem;
+}
+
+.desktop-company-dropdown {
+  left: -1rem;
+}
+
+.desktop-features-dropdown ul,
+.desktop-company-dropdown ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.desktop-features-dropdown ul li,
+.desktop-company-dropdown ul li {
+  display: flex;
+  gap: 1.2rem;
+  text-align: left;
+}
+
+.desktop-features-dropdown ul li a,
+.desktop-company-dropdown ul li a {
+  transition: color 0.2s ease-in-out;
+  color: var(--grey-500);
+  text-decoration: none;
+}
+
+.desktop-features-dropdown ul li a:hover,
+.desktop-company-dropdown ul li a:hover {
   color: var(--grey-950);
 }
 
