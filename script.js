@@ -10,6 +10,16 @@ const featuresDropDownEl = document.getElementById('featuresMenu');
 const companyDropDownEl = document.getElementById('companyMenu');
 const companyArrowDownEl = document.getElementById('companyArrowDown');
 const companyListItemEl = document.getElementById('companyListItem');
+const desktopFeaturesLinkEl = document.getElementById('desktopFeaturesLink');
+const desktopFeatureDropdownEl = document.getElementById(
+  'desktopFeatureDropdown',
+);
+const desktopFeatureArrowEl = document.getElementById('desktopFeatureArrow');
+const desktopCompanyArrowEl = document.getElementById('desktopCompanyArrow');
+const desktopCompanyDropdownEl = document.getElementById(
+  'desktopCompanyDropdown',
+);
+const desktopCompanyLinkEl = document.getElementById('desktopCompanyLink');
 
 // Mobile Menu
 
@@ -37,13 +47,45 @@ featuresListItemEL.addEventListener('click', () => {
   if (featuresListItemEL.getAttribute('aria-expanded') === 'false') {
     featuresDropDownEl.inert = false;
     featuresListItemEL.setAttribute('aria-expanded', 'true');
-    featuresDropDownEl.classList.add('show-features-drop-down');
+    featuresDropDownEl.classList.add('show-desktop-dropdown');
     featuresArrowDownEL.classList.add('arrow-rotate');
   } else {
     featuresDropDownEl.inert = true;
     featuresListItemEL.setAttribute('aria-expanded', 'false');
-    featuresDropDownEl.classList.remove('show-features-drop-down');
+    featuresDropDownEl.classList.remove('show-desktop-dropdown');
     featuresArrowDownEL.classList.remove('arrow-rotate');
+  }
+});
+
+// Company Drop Down Menu
+
+desktopCompanyLinkEl.addEventListener('click', () => {
+  if (desktopCompanyLinkEl.getAttribute('aria-expanded') === 'false') {
+    desktopCompanyDropdownEl.inert = false;
+    desktopCompanyLinkEl.setAttribute('aria-expanded', 'true');
+    desktopCompanyDropdownEl.classList.add('show-desktop-dropdown');
+    desktopCompanyArrowEl.classList.add('arrow-rotate');
+  } else {
+    desktopCompanyDropdownEl.inert = true;
+    desktopCompanyLinkEl.setAttribute('aria-expanded', 'false');
+    desktopCompanyDropdownEl.classList.remove('show-desktop-dropdown');
+    desktopCompanyArrowEl.classList.remove('arrow-rotate');
+  }
+});
+
+// Desktop Dropdown
+
+desktopFeaturesLinkEl.addEventListener('click', () => {
+  if (desktopFeaturesLinkEl.getAttribute('aria-expanded') === 'false') {
+    desktopFeatureDropdownEl.inert = false;
+    desktopFeaturesLinkEl.setAttribute('aria-expanded', 'true');
+    desktopFeatureDropdownEl.classList.add('show-desktop-dropdown');
+    desktopFeatureArrowEl.classList.add('arrow-rotate');
+  } else {
+    desktopFeatureDropdownEl.inert = true;
+    desktopFeaturesLinkEl.setAttribute('aria-expanded', 'false');
+    desktopFeatureDropdownEl.classList.remove('show-desktop-dropdown');
+    desktopFeatureArrowEl.classList.remove('arrow-rotate');
   }
 });
 

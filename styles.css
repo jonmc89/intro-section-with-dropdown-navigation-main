@@ -256,30 +256,34 @@ header {
 
 /* Desktop Features Dropdown */
 
-.desktop-features,
-.desktop-company {
-  position: relative;
-}
-
 .desktop-features-dropdown,
 .desktop-company-dropdown {
   position: absolute;
   top: 2rem;
-  z-index: 99;
-  box-shadow: 0rem 0.5rem 0.5rem var(--grey-500);
+  opacity: 0;
+  z-index: -1;
+  box-shadow: 0rem 0.5rem 1rem var(--grey-500);
   border-radius: 0.625rem;
   background-color: var(--white);
-  padding: 1rem;
-  width: auto;
+  padding: 1.5rem;
   height: auto;
+  pointer-events: none;
 }
 
+.show-desktop-dropdown {
+  opacity: 1;
+  z-index: 99;
+  pointer-events: auto;
+}
 .desktop-features-dropdown {
-  left: -4rem;
+  top: 4rem;
+  left: 7rem;
 }
 
 .desktop-company-dropdown {
-  left: -1rem;
+  top: 4rem;
+  left: 21rem;
+  width: auto;
 }
 
 .desktop-features-dropdown ul,

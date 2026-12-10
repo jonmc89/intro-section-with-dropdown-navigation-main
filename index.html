@@ -111,13 +111,25 @@
         <nav class="desktop-nav">
           <ul>
             <li class="desktop-features">
-              <a class="desktop-nav-link" href="#">Features </a>
+              <a
+                id="desktopFeaturesLink"
+                class="desktop-nav-link"
+                href="#"
+                aria-label="Open features dropdown"
+                aria-expanded="false"
+                aria-controls="desktopFeatureDropdown"
+                >Features
+              </a>
               <img
                 id="desktopFeatureArrow"
                 src="./images/icon-arrow-down.svg"
                 alt="Arrow down icon"
               />
-              <div class="desktop-features-dropdown">
+              <div
+                id="desktopFeatureDropdown"
+                class="desktop-features-dropdown"
+                inert
+              >
                 <ul>
                   <li>
                     <img src="./images/icon-todo.svg" alt="Todo icon" /><a
@@ -147,9 +159,25 @@
               </div>
             </li>
             <li class="desktop-company">
-              <a class="desktop-nav-link" href="#">Company </a>
-              <img src="./images/icon-arrow-down.svg" alt="Arrow down icon" />
-              <div class="desktop-company-dropdown">
+              <a
+                id="desktopCompanyLink"
+                class="desktop-nav-link"
+                href="#"
+                aria-label="Open Company dropdown"
+                aria-expanded="false"
+                aria-controls="desktopCompanyDropdown"
+                >Company
+              </a>
+              <img
+                id="desktopCompanyArrow"
+                src="./images/icon-arrow-down.svg"
+                alt="Arrow down icon"
+              />
+              <div
+                id="desktopCompanyDropdown"
+                class="desktop-company-dropdown"
+                inert
+              >
                 <ul>
                   <li>
                     <a href="#">History</a>
